@@ -8,7 +8,7 @@ Then use the create mod to automate everything, from wood too diamonds
 ##
 ### Recipies
 ###
-there is low mod tampering, so you don't need to relearn a mods recipies. 
+there is low mod tampering, so you don't need to relearn a mod's recipies. 
 New recipie type, refining, is done in a crafting table; using one item to turn others into a different item.
 
 <details>
